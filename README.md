@@ -1,11 +1,13 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=👋+Hi,+I'm+Swayam;🧑‍💻+Systems,+Security+%26+Backend;🇮🇳+From+India" alt="Typing SVG" />
 
 # 👨‍💻 About Me
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg">
   <img alt="Swayam's GitHub Dashboard" src="./dark_mode.svg">
-</picture>
+</picture> -->
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=swayam5342&theme=2)](https://git-wrapped.com/profiles/swayam5342?theme=2)
 
 ---
 
